@@ -1,5 +1,12 @@
 # Change Log
 
+## [14.0.2](https://github.com/uuidjs/uuid/compare/v14.0.1...v14.0.2) (2026-07-07)
+
+
+### Bug Fixes
+
+* **v7:** align default seq formula in v7Bytes with updateV7State ([#965](https://github.com/uuidjs/uuid/issues/965)) ([a67db57](https://github.com/uuidjs/uuid/commit/a67db57f7ae169e97c2573fd9d852b8364f89bf8))
+
 ## [14.0.1](https://github.com/uuidjs/uuid/compare/v14.0.0...v14.0.1) (2026-06-20)
 
 
